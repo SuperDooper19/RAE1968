@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rajasthan Auto Enterprises | Authorized Mahindra Spare Parts Dealer</title>
+    <meta name="description" content="Authorized Mahindra & Mahindra spare parts dealer based in Kashmere Gate, Delhi. Established in 1968. Wholesale and retail auto parts.">
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        rae: {
+                            red: '#dc2626',
+                            darkred: '#b91c1c',
+                            light: '#fef2f2',
+                            dark: '#111827',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(17, 24, 39, 0.82), rgba(17, 24, 39, 0.70)), url('https://images.unsplash.com/photo-1601362840469-51e4d8d58785?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(220, 38, 38, 0.1), 0 10px 10px -5px rgba(220, 38, 38, 0.04);
+        }
+        .whatsapp-float {
+            animation: pulse-ring 2s infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 antialiased flex flex-col min-h-screen">
+
+    <!-- Top Bar -->
+    <div class="bg-rae-red text-white py-2 text-xs md:text-sm hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
+            <div class="flex space-x-6">
+                <span class="flex items-center"><i class="fa-solid fa-phone mr-2"></i> +91 8810614290 / 011-41831065</span>
+                <span class="flex items-center"><i class="fa-solid fa-envelope mr-2"></i> rajasthanautoenterprises1968@gmail.com</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="https://maps.app.goo.gl/XqMBiR7M4rtHKBjx6" target="_blank" class="hover:text-gray-200 transition">
+                    <i class="fa-solid fa-location-dot mr-1"></i> Kashmere Gate, Delhi
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="flex items-center gap-3">
+                        <div class="h-14 w-14 rounded overflow-hidden shadow-sm bg-black flex items-center justify-center">
+                            <img src="https://i.pinimg.com/736x/6a/ee/0d/6aee0d19d02ed49ebe440cf33071299e.jpg" alt="Rajasthan Auto Enterprises Logo" class="h-full w-full object-cover object-center" onerror="this.src='https://placehold.co/100x100/000000/dc2626?text=RAE'">
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-extrabold text-xl md:text-2xl tracking-tight text-gray-900 leading-none">RAJASTHAN AUTO</span>
+                            <span class="text-rae-red font-bold text-sm md:text-base leading-tight tracking-wider">ENTERPRISES</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-rae-red font-semibold transition-colors duration-200">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-rae-red font-semibold transition-colors duration-200">About Us</a>
+                    <a href="#products" class="text-gray-700 hover:text-rae-red font-semibold transition-colors duration-200">Products</a>
+                    <a href="#contact" class="text-gray-700 hover:text-rae-red font-semibold transition-colors duration-200">Contact</a>
+                    <a href="#contact" class="bg-rae-red hover:bg-rae-darkred text-white px-6 py-2.5 rounded-full font-bold shadow-lg transition-colors duration-300">
+                        Get a Quote
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-700 hover:text-rae-red focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-xl pb-4">
+            <a href="#home" class="block px-4 py-3 text-base font-medium text-gray-700 hover:text-rae-red hover:bg-gray-50 border-b border-gray-50">Home</a>
+            <a href="#about" class="block px-4 py-3 text-base font-medium text-gray-700 hover:text-rae-red hover:bg-gray-50 border-b border-gray-50">About Us</a>
+            <a href="#products" class="block px-4 py-3 text-base font-medium text-gray-700 hover:text-rae-red hover:bg-gray-50 border-b border-gray-50">Products</a>
+            <a href="#contact" class="block px-4 py-3 text-base font-medium text-gray-700 hover:text-rae-red hover:bg-gray-50 border-b border-gray-50">Contact</a>
+            <div class="px-4 pt-4 pb-2">
+                <p class="text-sm text-gray-500 mb-2"><i class="fa-solid fa-phone text-rae-red mr-2"></i> 8810614290</p>
+                <a href="#contact" class="block w-full text-center bg-rae-red text-white px-4 py-3 rounded-md font-bold shadow">Get a Quote</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg relative flex items-center py-32 md:py-48">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-center md:text-left flex flex-col md:flex-row items-center">
+            <div class="md:w-2/3">
+                <div class="inline-block bg-rae-red text-white px-4 py-1 rounded-full text-sm font-bold uppercase tracking-wider mb-6 shadow-md border border-red-500">
+                    <i class="fa-solid fa-certificate mr-2"></i> Established 1968
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-7xl font-extrabold text-white leading-tight mb-6">
+                    Authorized <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-400 to-rae-red">Mahindra</span><br> Spare Parts Dealer
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto md:mx-0 font-light leading-relaxed">
+                    Over 5 decades of trust. Your premier source for wholesale and retail genuine Mahindra & Mahindra auto parts in Delhi.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                    <a href="#contact" class="bg-rae-red hover:bg-rae-darkred text-white px-8 py-4 rounded-md font-bold text-lg shadow-lg hover:shadow-xl transition-all duration-300 text-center flex items-center justify-center">
+                        Contact Us Today <i class="fa-solid fa-arrow-right ml-3"></i>
+                    </a>
+                    <a href="#products" class="bg-white hover:bg-gray-100 text-rae-dark px-8 py-4 rounded-md font-bold text-lg shadow-lg transition-all duration-300 text-center border-2 border-transparent">
+                        View Product Range
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Trust Badge Element -->
+            <div class="hidden md:flex md:w-1/3 justify-end mt-12 md:mt-0">
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 p-8 rounded-2xl shadow-2xl text-center">
+                    <i class="fa-solid fa-award text-6xl text-rae-red mb-4"></i>
+                    <h3 class="text-2xl font-bold text-white mb-2">100% Genuine</h3>
+                    <p class="text-gray-300">Authorized Mahindra & Mahindra Parts</p>
+                    <hr class="border-gray-500 my-4">
+                    <p class="text-white font-semibold">Wholesale & Retail</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features/Stats Bar -->
+    <section class="bg-white py-12 border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-4">
+                    <div class="bg-rae-light w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 text-rae-red text-2xl">
+                        <i class="fa-solid fa-calendar-check"></i>
+                    </div>
+                    <h4 class="text-3xl font-bold text-gray-900 mb-1">1968</h4>
+                    <p class="text-gray-500 font-medium">Year Established</p>
+                </div>
+                <div class="p-4">
+                    <div class="bg-rae-light w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 text-rae-red text-2xl">
+                        <i class="fa-solid fa-gears"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-1 mt-3">Authorized</h4>
+                    <p class="text-gray-500 font-medium">Mahindra Dealer</p>
+                </div>
+                <div class="p-4">
+                    <div class="bg-rae-light w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 text-rae-red text-2xl">
+                        <i class="fa-solid fa-boxes-stacked"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-1 mt-3">Wholesale</h4>
+                    <p class="text-gray-500 font-medium">& Retail Supplier</p>
+                </div>
+                <div class="p-4">
+                    <div class="bg-rae-light w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4 text-rae-red text-2xl">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-1 mt-3">Delhi Hub</h4>
+                    <p class="text-gray-500 font-medium">Kashmere Gate</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col lg:flex-row gap-16 items-center">
+                <div class="lg:w-1/2 relative">
+                    <div class="absolute -top-4 -left-4 w-24 h-24 bg-rae-red rounded-lg opacity-20"></div>
+                    <div class="absolute -bottom-4 -right-4 w-32 h-32 bg-gray-300 rounded-lg opacity-50 z-0"></div>
+                    <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=1000&auto=format&fit=crop" alt="Auto Parts Warehouse" class="rounded-xl shadow-2xl relative z-10 w-full h-auto border-4 border-white">
+                    
+                    <div class="absolute bottom-10 -right-8 bg-white p-6 rounded-lg shadow-xl z-20 border-l-4 border-rae-red hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <div class="text-rae-red text-4xl"><i class="fa-solid fa-truck-fast"></i></div>
+                            <div>
+                                <p class="text-2xl font-bold text-gray-900">Pan-India</p>
+                                <p class="text-gray-600">Distribution Network</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <h5 class="text-rae-red font-bold uppercase tracking-widest text-sm mb-2">About Our Legacy</h5>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6 leading-tight">
+                        Driving Excellence Since <span class="text-rae-red">1968</span>
+                    </h2>
+                    <p class="text-gray-600 mb-6 text-lg leading-relaxed">
+                        Located in the heart of India's automotive hub, Bara Bazaar, Kashmere Gate, <strong>Rajasthan Auto Enterprises</strong> has been a cornerstone in the auto parts industry for over five decades. 
+                    </p>
+                    <p class="text-gray-600 mb-8 text-lg leading-relaxed">
+                        As an <strong>Authorized Mahindra & Mahindra spare parts dealer</strong>, we pride ourselves on delivering 100% genuine components. Whether you are a retailer looking for bulk wholesale supplies or an individual seeking precise parts for your vehicle, our expansive inventory and expert staff ensure you get exactly what you need.
+                    </p>
+                    
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-rae-red mt-1.5 mr-3"></i>
+                            <span class="text-gray-700 font-medium">Comprehensive range of Mahindra & Mahindra OEM parts.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-rae-red mt-1.5 mr-3"></i>
+                            <span class="text-gray-700 font-medium">Competitive pricing for both Wholesale and Retail clients.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-circle-check text-rae-red mt-1.5 mr-3"></i>
+                            <span class="text-gray-700 font-medium">Dedicated support team with decades of technical expertise.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h5 class="text-rae-red font-bold uppercase tracking-widest text-sm mb-2">Our Inventory</h5>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900">Mahindra Spare Parts Categories</h2>
+                <div class="w-24 h-1 bg-rae-red mx-auto mt-6 rounded"></div>
+                <p class="mt-6 text-gray-600 max-w-2xl mx-auto text-lg">We stock a comprehensive range of genuine parts to ensure your vehicle's peak performance and longevity.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Category 1: Engine Components -->
+                <div class="card-hover bg-gray-50 rounded-xl overflow-hidden border border-gray-100 shadow-sm group">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1616791098453-9e1e6fb5e6db?q=80&w=800&auto=format&fit=crop" alt="Engine Components" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-white rounded-full shadow flex items-center justify-center text-rae-red text-xl -mt-12 relative z-20 mb-4 border border-gray-100">
+                            <i class="fa-solid fa-piston"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Engine Components</h3>
+                        <p class="text-gray-600 text-sm">Pistons, rings, bearings, gaskets, belts, and full engine overhaul kits for all Mahindra models.</p>
+                    </div>
+                </div>
+
+                <!-- Category 2: Body Parts -->
+                <div class="card-hover bg-gray-50 rounded-xl overflow-hidden border border-gray-100 shadow-sm group">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=800&auto=format&fit=crop" alt="Body Parts" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-white rounded-full shadow flex items-center justify-center text-rae-red text-xl -mt-12 relative z-20 mb-4 border border-gray-100">
+                            <i class="fa-solid fa-car-side"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Body Parts & Panels</h3>
+                        <p class="text-gray-600 text-sm">Bumpers, doors, mirrors, grilles, and structural body components ensuring perfect fitment.</p>
+                    </div>
+                </div>
+
+                <!-- Category 3: Electrical Systems -->
+                <div class="card-hover bg-gray-50 rounded-xl overflow-hidden border border-gray-100 shadow-sm group">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?q=80&w=800&auto=format&fit=crop" alt="Electrical Systems" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-white rounded-full shadow flex items-center justify-center text-rae-red text-xl -mt-12 relative z-20 mb-4 border border-gray-100">
+                            <i class="fa-solid fa-car-battery"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Electrical Systems</h3>
+                        <p class="text-gray-600 text-sm">Alternators, starter motors, wiring harnesses, sensors, and lighting solutions.</p>
+                    </div>
+                </div>
+
+                <!-- Category 4: Suspension & Brakes -->
+                <div class="card-hover bg-gray-50 rounded-xl overflow-hidden border border-gray-100 shadow-sm group">
+                    <div class="h-48 bg-gray-200 overflow-hidden relative">
+                        <div class="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-colors z-10"></div>
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800&auto=format&fit=crop" alt="Suspension & Brakes" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="p-6">
+                        <div class="w-12 h-12 bg-white rounded-full shadow flex items-center justify-center text-rae-red text-xl -mt-12 relative z-20 mb-4 border border-gray-100">
+                            <i class="fa-solid fa-compact-disc"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Suspension & Brakes</h3>
+                        <p class="text-gray-600 text-sm">Brake pads, rotors, shock absorbers, struts, and steering components for safety.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center bg-gray-900 text-white p-8 rounded-xl flex flex-col md:flex-row items-center justify-between shadow-xl">
+                <div class="text-left mb-6 md:mb-0">
+                    <h3 class="text-2xl font-bold mb-2">Looking for a specific part?</h3>
+                    <p class="text-gray-400">Share the part number or vehicle details with our experts.</p>
+                </div>
+                <a href="#contact" class="bg-rae-red hover:bg-rae-darkred text-white px-8 py-3 rounded-md font-bold transition-colors whitespace-nowrap">
+                    Enquire Now <i class="fa-solid fa-paper-plane ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                
+                <!-- Contact Info -->
+                <div>
+                    <h5 class="text-rae-red font-bold uppercase tracking-widest text-sm mb-2">Get In Touch</h5>
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6">Visit Our Store or Send an Enquiry</h2>
+                    <p class="text-gray-600 mb-10 text-lg">Whether you need bulk supplies or a single component, our team is ready to assist you. Contact us via phone, email, or drop by our Kashmere Gate hub.</p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-white rounded-lg shadow flex items-center justify-center text-rae-red text-xl shrink-0 border border-gray-100">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Address</h4>
+                                <p class="text-gray-600 mt-1">1066/9, Bara Bazaar,<br>Kashmere Gate, Delhi-110007</p>
+                                <a href="https://maps.app.goo.gl/XqMBiR7M4rtHKBjx6" target="_blank" class="inline-flex items-center mt-2 text-rae-red font-semibold hover:underline">
+                                    Get Directions <i class="fa-solid fa-arrow-up-right-from-square ml-2 text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-white rounded-lg shadow flex items-center justify-center text-rae-red text-xl shrink-0 border border-gray-100">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Phone</h4>
+                                <p class="text-gray-600 mt-1">
+                                    <a href="tel:+918810614290" class="hover:text-rae-red">+91 8810614290</a><br>
+                                    <a href="tel:+919810387466" class="hover:text-rae-red">+91 9810387466</a><br>
+                                    <a href="tel:01141831065" class="hover:text-rae-red">011-41831065</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-12 h-12 bg-white rounded-lg shadow flex items-center justify-center text-rae-red text-xl shrink-0 border border-gray-100">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-bold text-gray-900">Email</h4>
+                                <p class="text-gray-600 mt-1">
+                                    <a href="mailto:rajasthanautoenterprises1968@gmail.com" class="hover:text-rae-red break-all">rajasthanautoenterprises1968@gmail.com</a>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="bg-white p-8 md:p-10 rounded-2xl shadow-xl border border-gray-100">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-6">Request a Quote / Query</h3>
+                    <form id="contactForm" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" id="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-rae-red focus:border-rae-red outline-none transition-colors bg-gray-50 focus:bg-white">
+                            </div>
+                            <div>
+                                <label for="phone" class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" id="phone" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-rae-red focus:border-rae-red outline-none transition-colors bg-gray-50 focus:bg-white">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-rae-red focus:border-rae-red outline-none transition-colors bg-gray-50 focus:bg-white">
+                        </div>
+                        
+                        <div>
+                            <label for="enquiry_type" class="block text-sm font-medium text-gray-700 mb-2">Enquiry Type</label>
+                            <select id="enquiry_type" class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-rae-red focus:border-rae-red outline-none transition-colors bg-gray-50 focus:bg-white">
+                                <option value="retail">Retail Parts Enquiry</option>
+                                <option value="wholesale">Wholesale / Bulk Order</option>
+                                <option value="general">General Information</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Part Details / Message</label>
+                            <textarea id="message" rows="4" required placeholder="Include part numbers or vehicle model if known..." class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-rae-red focus:border-rae-red outline-none transition-colors bg-gray-50 focus:bg-white resize-none"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-rae-red hover:bg-rae-darkred text-white font-bold py-4 px-6 rounded-lg shadow-lg transition-colors flex justify-center items-center">
+                            Submit Enquiry <i class="fa-solid fa-paper-plane ml-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- Map Embedded -->
+            <div class="mt-16 rounded-xl overflow-hidden shadow-lg border border-gray-200 h-96">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.9!2d77.2277887!3d28.6632028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd5f24ffd99f%3A0x3a1d6f6a39845f44!2sRAJASTHAN%20AUTO%20ENTERPRISES!5e0!3m2!1sen!2sin!4v1718900000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-4 border-rae-red mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="col-span-1">
+                    <div class="flex items-center gap-3 mb-6 bg-white p-2 rounded w-max">
+                         <div class="h-10 w-10 rounded bg-black flex items-center justify-center overflow-hidden">
+                             <img src="https://i.pinimg.com/736x/6a/ee/0d/6aee0d19d02ed49ebe440cf33071299e.jpg" alt="Logo" class="h-full w-full object-cover" onerror="this.src='https://placehold.co/100x100/000000/dc2626?text=RAE'">
+                         </div>
+                         <div class="flex flex-col">
+                             <span class="font-extrabold text-lg text-gray-900 leading-none">RAJASTHAN AUTO</span>
+                             <span class="text-rae-red font-bold text-xs leading-tight tracking-wider">ENTERPRISES</span>
+                         </div>
+                    </div>
+                    <p class="text-gray-400 mb-6">Authorized Mahindra & Mahindra spare parts dealer, providing premium wholesale and retail auto solutions since 1968.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-rae-red transition-colors text-white">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-rae-red transition-colors text-white">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-rae-red transition-colors text-white">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-rae-red transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-rae-red"></i> Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-rae-red transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-rae-red"></i> About Us</a></li>
+                        <li><a href="#products" class="text-gray-400 hover:text-rae-red transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-rae-red"></i> Products</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-rae-red transition-colors flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-rae-red"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Timings & Legal -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Business Hours</h4>
+                    <ul class="space-y-3 text-gray-400 mb-6">
+                        <li class="flex justify-between"><span>Monday - Saturday:</span> <span class="text-white">10:00 AM - 7:30 PM</span></li>
+                        <li class="flex justify-between"><span>Sunday:</span> <span class="text-rae-red font-semibold">Closed</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; <span id="currentYear"></span> Rajasthan Auto Enterprises. All rights reserved.</p>
+                <p class="mt-2 md:mt-0">Designed for Automotive Excellence.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/918810614290" target="_blank" class="fixed bottom-6 right-6 bg-[#25D366] text-white w-14 h-14 rounded-full flex items-center justify-center text-3xl shadow-lg hover:bg-[#1ebd5a] transition-colors z-50 whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+
+    <!-- Scripts -->
+    <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        const contactForm = document.getElementById('contactForm');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const name = document.getElementById('name').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const enquiryTypeEl = document.getElementById('enquiry_type');
+            const enquiryType = enquiryTypeEl.options[enquiryTypeEl.selectedIndex].text;
+            const message = document.getElementById('message').value.trim();
+
+            let waMessage = 'Hello, I have an enquiry for Rajasthan Auto Enterprises.\n\n';
+            waMessage += '*Name:* ' + name + '\n';
+            waMessage += '*Phone:* ' + phone + '\n';
+            if (email) waMessage += '*Email:* ' + email + '\n';
+            waMessage += '*Enquiry Type:* ' + enquiryType + '\n';
+            waMessage += '*Details:* ' + message;
+
+            const waURL = 'https://wa.me/918810614290?text=' + encodeURIComponent(waMessage);
+            window.open(waURL, '_blank');
+
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
